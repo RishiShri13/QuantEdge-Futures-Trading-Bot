@@ -1,5 +1,0 @@
-python-binance
-colorama
-tabulate
-numpy
-python-dotenv
